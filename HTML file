@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">MyProduct</h1>
+            <ul>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h2>Revolutionize Your Workflow</h2>
+            <p>Boost productivity with our all-in-one solution.</p>
+            <a href="#pricing" class="btn">Get Started</a>
+        </div>
+    </header>
+
+    <section id="features" class="section">
+        <h2>Features</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <h3>Fast Performance</h3>
+                <p>Our product is optimized for speed to save you time.</p>
+            </div>
+            <div class="feature">
+                <h3>Secure</h3>
+                <p>Advanced encryption keeps your data safe and private.</p>
+            </div>
+            <div class="feature">
+                <h3>Easy to Use</h3>
+                <p>User-friendly design for quick and easy setup.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <h2>Pricing</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Basic</h3>
+                <p>$9/month</p>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+            <div class="price-card">
+                <h3>Pro</h3>
+                <p>$19/month</p>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <p>$49/month</p>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 MyProduct. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
